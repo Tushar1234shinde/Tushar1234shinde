@@ -1,6 +1,5 @@
  <div align="center">
 
-
 # Hey, I'm Tushar Shinde 👋
 
 ### Full-Stack Software Developer
